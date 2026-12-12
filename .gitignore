@@ -1,0 +1,12 @@
+node_modules
+dist
+.env*
+!.env.example
+
+# kayıtlar ve sanatçı fotoğrafları ayrıca sağlanır; lisanslanmadan public depoya konmaz
+public/audio/**/*.mp3
+public/audio/**/*.m4a
+public/audio/**/*.wav
+public/images/artists/*.jpg
+public/images/artists/*.webp
+public/images/artists/*.png

@@ -1,0 +1,146 @@
+import type { RecordEntry } from "../types";
+import { pickSources } from "../sources";
+
+export const manco: RecordEntry = {
+  id: "rec-001",
+  slug: "baris-manco-gulpembe",
+  catalogue: "001",
+  song: {
+    title: "Gülpembe",
+    year: 1981,
+    genre: ["Anadolu Rock", "Progressive Rock"],
+    duration: "4:46",
+    album: "Sözüm Meclisten Dışarı",
+    composers: ["Ahmet Güvenç"],
+    lyricists: ["Barış Manço"],
+    label: "Türküola",
+    format: "LP, track 6",
+    release: {
+      text: "First issued on the 1981 LP Sözüm Meclisten Dışarı. A 1991 reissue added tracks for CD and cassette.",
+      sourceIds: ["wiki-tr-sozum", "wiki-tr-gulpembe"],
+    },
+    lyricsNote: "Lyrics by Barış Manço. The text is not reproduced here until a lyrics licence is in place.",
+  },
+  media: { format: "lp", description: "12\" LP, 33⅓ rpm" },
+  artist: {
+    slug: "baris-manco",
+    name: "Barış Manço",
+    nameSplit: ["Barış", "Manço"],
+    image: "/images/artists/baris-manco.webp",
+    imageCredit: "Cover of the LP Sözüm Meclisten Dışarı",
+    birth: "1943-01-02",
+    death: "1999-02-01",
+    roles: ["Singer", "Songwriter", "Composer", "Television host"],
+    biography: [
+      {
+        text: "Born Tosun Yusuf Mehmet Barış Manço in Üsküdar, Istanbul. He was in bands from high school onward, and in the early 1960s he was among the musicians who began joining rock to Anatolian folk.",
+        sourceIds: ["wiki-en-manco"],
+      },
+      {
+        text: "In February 1972 he founded Kurtalan Ekspres, the group that stayed with him for the rest of his career.",
+        sourceIds: ["wiki-tr-manco"],
+      },
+      {
+        text: "From 1988 his television programme 7'den 77'ye carried him into family living rooms. He travelled to about 150 countries for it.",
+        sourceIds: ["wiki-tr-manco", "wiki-en-manco"],
+      },
+    ],
+    albums: [
+      { title: "Dünden Bugüne", year: 1972 },
+      { title: "2023", year: 1975 },
+      { title: "Sözüm Meclisten Dışarı", year: 1981 },
+      { title: "Estağfurullah, Ne Haddimize!", year: 1983 },
+      { title: "24 Ayar Manço", year: 1985 },
+      { title: "Mega Manço", year: 1992 },
+      { title: "Mançoloji", year: 1999 },
+    ],
+    collaborations: ["Kurtalan Ekspres", "Kaygısızlar", "Les Mistigris", "Harmoniler"],
+    significance: {
+      text: "He wrote over 200 songs and took Anatolian rock from the concert hall into the family living room.",
+      sourceIds: ["wiki-tr-manco"],
+    },
+  },
+  world: {
+    accent: "#7A2233",
+    paper: "#E9DFC9",
+    key: "#F4ECE2",
+    rim: "#B0405E",
+    haze: 0.02,
+    voice: "grotesk",
+    mood: "Theatrical and a little cosmic: a burgundy rim, a clean studio key, synthesizer-era gloss.",
+  },
+  visuals: {},
+  audio: { src: "/audio/baris-manco/gulpembe.mp3", start: 99.5, end: 288.5 },
+  story: {
+    statement: "A song named after a grandmother.",
+    intro: {
+      text: "Manço said many times that Gülpembe was written for his paternal grandmother, Nimet Manço. She died during the Ramazan Bayramı of 1957, when he was thirteen.",
+      sourceIds: ["wiki-tr-gulpembe"],
+    },
+    paragraphs: [
+      { text: "The music is by Ahmet Güvenç, bassist of Kurtalan Ekspres. Manço wrote the words.", sourceIds: ["wiki-tr-gulpembe", "wiki-tr-sozum"] },
+      {
+        text: "It sits on side one of Sözüm Meclisten Dışarı, a record full of synthesizers: Minimoog, ARP Omni 2 and Roland SH-3A, played alongside wind and string guests. Dönence, another of his best-known songs, is on the same album.",
+        sourceIds: ["wiki-tr-sozum"],
+      },
+      { text: "His son, Doğukan Manço, has since confirmed where the song came from. Nilüfer later recorded her own version.", sourceIds: ["wiki-tr-gulpembe"] },
+    ],
+    moment: { year: 1957, title: "Ramazan Bayramı", detail: "Nimet Manço dies. Her grandson is thirteen.", sourceIds: ["wiki-tr-gulpembe"] },
+  },
+  timeline: [
+    { year: 1943, title: "Born in Üsküdar", sourceIds: ["wiki-en-manco"] },
+    { year: 1962, title: "Harmoniler", detail: "Among the first to join rock to Anatolian folk", sourceIds: ["wiki-en-manco"] },
+    { year: 1970, title: "Dağlar Dağlar", detail: "First hit single, over 700,000 copies", sourceIds: ["wiki-en-manco"] },
+    { year: 1972, title: "Kurtalan Ekspres", detail: "Founded in February", sourceIds: ["wiki-tr-manco"] },
+    { year: 1975, title: "2023", detail: "His first concept album", sourceIds: ["wiki-en-manco"] },
+    { year: 1981, title: "Sözüm Meclisten Dışarı", detail: "Gülpembe and Dönence", sourceIds: ["wiki-tr-sozum"] },
+    { year: 1988, title: "7'den 77'ye", detail: "Premieres on TRT 1 in October", sourceIds: ["wiki-tr-manco"] },
+    { year: 1991, title: "State Artist", sourceIds: ["wiki-tr-manco"] },
+    { year: 1999, title: "Mançoloji", detail: "Final album. Dies 1 February in Moda", sourceIds: ["wiki-en-manco"] },
+  ],
+  statistics: [
+    { value: 378, label: "Episodes of 7'den 77'ye", context: "October 1988 to June 1998", sourceIds: ["wiki-tr-manco"] },
+    { value: 150, label: "Countries visited for the programme", context: "Approximate figure", sourceIds: ["wiki-en-manco"] },
+    { value: 200, suffix: "+", label: "Compositions", sourceIds: ["wiki-tr-manco"] },
+    { value: 12, label: "Gold records", context: "Plus one platinum", sourceIds: ["wiki-tr-manco"] },
+  ],
+  awards: [
+    { year: 1987, title: "Turkish Culture Ambassador", institution: "Kingdom of Belgium", sourceIds: ["wiki-tr-manco"] },
+    { year: 1991, title: "State Artist", institution: "Republic of Türkiye", sourceIds: ["wiki-tr-manco"] },
+    { year: 1991, title: "International Culture and Peace Award", institution: "Soka University, Japan", sourceIds: ["wiki-tr-manco"] },
+    { year: 1992, title: "Chevalier des Arts et des Lettres", institution: "French Republic", sourceIds: ["wiki-tr-manco"] },
+    { year: 1994, title: "Peace Diploma", institution: "Kocaeli University", sourceIds: ["wiki-tr-manco"] },
+    { year: 1995, title: "High Honour Medal", institution: "Min-On Foundation, Japan", sourceIds: ["wiki-tr-manco"] },
+  ],
+  era: {
+    year: 1981,
+    city: "Istanbul",
+    headline: "The year after the coup.",
+    facets: {
+      music: {
+        text: "Anatolian rock had spent a decade putting electric instruments under folk melody. By 1981 Manço's group was layering analogue synthesizers over that foundation.",
+        sourceIds: ["wiki-en-manco", "wiki-tr-sozum"],
+      },
+      culture: {
+        text: "The album came out a year after the military coup of 12 September 1980. Cem Karaca, from the same scene, was already in exile in West Germany, and the new regime moved against him.",
+        sourceIds: ["wiki-en-karaca"],
+      },
+      technology: {
+        text: "Minimoog, ARP Omni 2 and Roland SH-3A. Portable synthesizers made in America and Japan were now in an Istanbul studio.",
+        sourceIds: ["wiki-tr-sozum"],
+      },
+      listening: { text: "Türküola issued it as a long-player. Ten years later it was re-sequenced for CD and cassette.", sourceIds: ["wiki-tr-sozum"] },
+      world: { text: "In August 1981 MTV began broadcasting in the United States. Pop music was starting to be something you watched.", sourceIds: ["wiki-en-mtv"] },
+    },
+    objects: [
+      { kind: "radio", label: "Valve radio", position: [-4.6, 0, -1.4], rotationY: 0.5, revealAt: 0.2, essential: true },
+      { kind: "crt", label: "Television set", position: [4.7, 0, -1.9], rotationY: -0.55, revealAt: 0.4, essential: true },
+      { kind: "cassette", label: "Cassette deck", position: [-3.3, 0, 2.4], rotationY: 0.25, revealAt: 0.6 },
+      { kind: "telephone", label: "Rotary telephone", position: [3.4, 0, 2.2], rotationY: -0.4, revealAt: 0.75 },
+      { kind: "newspaper", label: "Morning paper", position: [0.8, 0, 3.4], rotationY: 0.18, revealAt: 0.9 },
+    ],
+  },
+  sources: pickSources(["wiki-tr-gulpembe", "wiki-tr-sozum", "wiki-tr-manco", "wiki-en-manco", "wiki-en-karaca", "wiki-en-mtv"]),
+  relatedRecords: ["cem-karaca-tamirci-ciragi", "erkin-koray-cemalim", "muslum-gurses-itirazim-var"],
+  discovery: { decade: "1980s", moods: ["Tender", "Remembering"] },
+};
