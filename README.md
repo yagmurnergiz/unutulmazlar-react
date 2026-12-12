@@ -2,7 +2,7 @@
 
 > Anadolu rock'tan arabeske, Türk sanat müziğinden tangoya: 11 şarkı, 11 plak, 11 hikâye. Tek bir kaydırma hareketiyle girilen, tarayıcıda çalışan etkileşimli bir müzik müzesi.
 
-![Arşiv sayfası](screenshots/Web_Gelistirme_Yapay_Zeka_Ekran_Goruntusu.png)
+![Arşiv sayfası](screenshots/arsiv.png)
 
 **Canlı link:** https://unutulmazlar-react.netlify.app
 **GitHub:** https://github.com/yagmurnergiz/unutulmazlar-react
@@ -137,7 +137,7 @@ Geliştirme sürecinde yapay zeka asistanı olarak **Claude** kullandım.
 
 | Giriş | Arşiv |
 |---|---|
-| ![Giriş](screenshots/giris.png) | ![Arşiv](screenshots/Web_Gelistirme_Yapay_Zeka_Ekran_Goruntusu.png) |
+| ![Giriş](screenshots/Web_Gelistirme_Yapay_Zeka_Ekran_Goruntusu.png) | ![Arşiv](screenshots/arsiv.png) |
 
 | Sanatçı sayfası | Favoriler (boş raf) |
 |---|---|
