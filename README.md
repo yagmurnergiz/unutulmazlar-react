@@ -8,6 +8,8 @@
 **GitHub:** https://github.com/yagmurnergiz/unutulmazlar-react
 **Geliştiren:** Yağmur Nergiz
 
+> **Not:** Canlı sitede şarkılar çalmaz. Şarkı kayıtları telifli olduğu için GitHub'a ve canlı siteye eklenmedi. Kayıtlar yerelde `public/audio` klasörüne konduğunda her plak kendi şarkısını çalar (ayrıntı: *4. Kurulum → Ses kayıtları ve fotoğraflar hakkında*).
+
 ---
 
 ## 1. Proje nedir?
@@ -96,7 +98,13 @@ npm run typecheck  # yalnızca TypeScript denetimi
 İsteğe bağlı: `.env.example` dosyasını `.env` olarak kopyalayıp `VITE_SITE_URL` değerine canlı adresi yaz (canonical ve JSON-LD bağlantıları bunu kullanır).
 
 ### Ses kayıtları ve fotoğraflar hakkında
-Şarkı kayıtları (`public/audio/**`) ve sanatçı fotoğrafları (`public/images/artists/*`) telif kapsamındadır; `.gitignore` bunları **bilerek** public depoya koymaz. Kayıt yoksa site her plak için tarayıcıda üretilen kısa bir sentez tonu çalar ve bunun bir yer tutucu olduğunu söyler; fotoğraf yoksa çerçeve not ile boş kalır. Lisanslı dosyaları ilgili klasöre koymak yeterlidir.
+Şarkı kayıtları (`public/audio/**`) ve sanatçı fotoğrafları (`public/images/artists/*`) telif kapsamındadır; `.gitignore` bunları **bilerek** public depoya koymaz. Bu yüzden canlı sitede şarkılar çalmaz; site hata vermeden sessiz devam eder, fotoğraf yoksa çerçeve not ile boş kalır. Kayıtları yerelde aşağıdaki yapıyla `public/audio` klasörüne koyup `npm run dev` ile çalıştırınca her plak kendi şarkısını çalar:
+
+```
+public/audio/baris-manco/gulpembe.mp3
+public/audio/cem-karaca/tamirci-ciragi.mp3
+...
+```
 
 ---
 
@@ -106,6 +114,8 @@ npm run typecheck  # yalnızca TypeScript denetimi
 2. Netlify → *Add new site* → *Import an existing project* → depoyu seç.
 3. Build command: `npm run build` · Publish directory: `dist`
 4. Ortam değişkeni: `VITE_SITE_URL = https://unutulmazlar-react.netlify.app`
+
+Canlı sürümde ses kayıtları yer almaz (telif nedeniyle); sitenin tüm diğer özellikleri canlıda çalışır.
 
 `public/_redirects` dosyası (`/* /index.html 200`) sayesinde `/archive`, `/record/...` gibi adresler doğrudan açıldığında da çalışır.
 
